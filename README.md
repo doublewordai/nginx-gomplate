@@ -35,7 +35,7 @@ docker run -d \
   -e SERVER_NAME=example.com \
   -e BACKEND_URL=http://api:3000 \
   -v $(pwd)/default.conf.gotmpl:/etc/nginx/conf.d/default.conf.gotmpl:ro \
-  ghcr.io/fergusfinn/nginx-gomplate
+  ghcr.io/doublewordai/nginx-gomplate
 ```
 
 The container will:
